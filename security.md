@@ -26,7 +26,7 @@
 
 <!-- Button 1 -->
 <div align="center">
-  <a href="https://share.google/56Tv2gSKs0ztcSqIj">
+  <a href="https://share.google/AxWaHzF1Vc4oXrCW8">
     <img src="https://img.shields.io/badge/📖%20OPEN%20THE%20GUIDE-00695C?style=for-the-badge&logo=google&labelColor=37474F&color=4DB6AC" alt="Open the Guide" />
   </a>
 </div>
@@ -88,7 +88,7 @@ Most Python editor tutorials stop at a single text box. **This guide builds a re
 
 <!-- Button 2 -->
 <div align="center">
-  <a href="https://share.google/56Tv2gSKs0ztcSqIj">
+  <a href="https://share.google/AxWaHzF1Vc4oXrCW8">
     <img src="https://img.shields.io/badge/🚀%20START%20THE%20GUIDE-00695C?style=for-the-badge&logo=google&labelColor=37474F&color=4DB6AC" alt="Start the Guide" />
   </a>
 </div>
@@ -239,7 +239,7 @@ Yes — the code is yours to use.
 
 <!-- Button 3 -->
 <div align="center">
-  <a href="https://share.google/56Tv2gSKs0ztcSqIj">
+  <a href="https://share.google/AxWaHzF1Vc4oXrCW8">
     <img src="https://img.shields.io/badge/⬇️%20OPEN%20THE%20GUIDE-00695C?style=for-the-badge&logo=google&labelColor=37474F&color=4DB6AC" alt="Open the Guide" />
   </a>
 </div>
